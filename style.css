@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #e0e6f0; /* Latar belakang abu-abu muda */
+    color: #333;
+    line-height: 1.6;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3f51b5; /* Biru gelap */
+    color: white;
+    padding: 10px 20px;
+    font-size: 0.9em;
+}
+
+.page-header .header-main h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.page-header .header-info {
+    text-align: right;
+}
+
+.page-header .header-info p {
+    margin: 0;
+}
+
+.intro-section {
+    background-color: #6a5acd; /* Ungu gelap */
+    color: white;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+.intro-section p {
+    margin: 5px 0;
+}
+
+.content-wrapper {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+.data-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.section-title {
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    font-size: 1.5em;
+    color: white;
+    background-color: #7b68ee; /* Ungu sedang */
+    border-radius: 3px;
+    display: inline-block;
+}
+
+/* Penampung grafik */
+.chart-container {
+    position: relative;
+    width: 100%;
+    /* Tinggi 400px agar ada ruang, tetapi gambar akan menyesuaikan */
+    height: 400px; 
+    margin-top: 20px;
+}
+
+/* PERBAIKAN 3: Aturan untuk gambar di dalam wadah */
+.chart-container img {
+    width: 100%; /* Membuat gambar mengisi lebar penuh wadah */
+    height: 100%; /* Membuat gambar mengisi tinggi penuh wadah */
+    object-fit: contain; /* Memastikan gambar tidak terdistorsi */
+}
+
+.page-footer {
+    font-size: 0.85em;
+    color: #666;
+    background-color: #d6e0f5;
+    padding: 15px 20px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+/* Perbaikan: Ganti .img yang salah menjadi .superscript */
+.superscript {
+    vertical-align: super;
+    font-size: 0.7em;
+}
